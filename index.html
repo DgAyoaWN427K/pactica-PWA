@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Ball API</title>
+<link rel="manifest" href="manifest.json">
+ <link rel="icon" href="Dragon-Ball-PNG-Photos-3782392217.png">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<script src="code.js"></script>
+
+  <h1>Personajes Dragon Ball</h1>
+
+  <label><strong>ID:</strong></label>
+  <input type="number" id="charId" min="1" placeholder="Ej: 3">
+  <button onclick="fetchCharacter()">Buscar personaje</button>
+
+  <div id="characterDetails"></div>
+<script src="code.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js")
+  .then(() => console.log("SW registrado"))
+  .catch(err => console.log("Error registrando SW:", err));
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+"name": "API Dragon Ball",
+"short_name": "API",
+"start_url": "/index.html",
+"display": "standalone",
+"theme_color": "#007bff",
+"icons": [{ "src":"icons/icon-192.png", "sizes": "192x192" }]
+}
